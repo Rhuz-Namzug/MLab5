@@ -1,0 +1,71 @@
+#main {
+    margin: auto;
+    width: 90%;
+}
+#main tr td input[type=text], input[type=number]{
+    font-size: 12px;
+}
+
+#banner {
+    background-color: gray;
+}
+#banner  td {
+    text-align: center;
+}
+#left1 {
+    font-size: 12px;
+    padding-bottom: 50px;
+}
+#left1 tr td{
+    font-weight: bold;
+}
+#tips  td tr{
+    text-align: right;
+}
+#left2 {
+    font-size: 12px;
+}
+#left2 tr td{
+    font-weight: bold;
+}
+#Cal {
+    text-align: center;
+}
+#left3 {
+    font-size: 12px;
+}
+#left3 tr td{
+    font-weight: bold;
+}
+#Time {
+    text-align: center;
+}
+
+#right{
+    width: 650px;
+    text-align: center;
+}
+
+#video {
+    margin: auto;
+    width: 350px;
+    height: 250px;
+    align-content: center;
+}
+p{
+    font-size: 12px;
+    text-align: center;
+}
+#tab1 {
+    border: 3px solid black;
+}
+#tab1 tr td{
+    border: 2px solid black;
+}
+
+#tab2 {
+    border: 3px solid black;
+}
+#tab2 tr td{
+    border: 2px solid black;
+}
